@@ -1,0 +1,7 @@
+name,workstation_link,status
+Trạm Xét Nghiệm Huyết Học,ws://192.168.1.101:5000,1
+Trạm Xét Nghiệm Sinh Hóa,ws://192.168.1.102:5000,1
+Trạm Xét Nghiệm Nước Tiểu,ws://192.168.1.103:5000,1
+Trạm Xét Nghiệm Vi Sinh,ws://192.168.1.104:5000,1
+Trạm Xét Nghiệm Miễn Dịch,ws://192.168.1.105:5000,1
+Trạm Xét Nghiệm PCR,ws://192.168.1.106:5000,1

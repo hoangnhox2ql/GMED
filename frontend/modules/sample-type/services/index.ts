@@ -1,0 +1,1 @@
+export { sampleTypeService } from './sampleTypeService';

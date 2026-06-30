@@ -1,0 +1,387 @@
+test_index_code,index_name,alias
+17OHP,17-OH Progesterone,170H Progest
+ACE,Angiotensin-Converting Enzyme,ACE
+ACTH,Adrenocorticotropic Hormone,ACTH
+CORTISOL,Cortisol,Cortisol
+CORTISOL_PRE,Cortisol Pre-Stimulation,Cortisol Pre
+CORTISOL_30MIN,Cortisol 30-min Post-Stimulation,Cortisol 30 min Post
+CORTISOL_60MIN,Cortisol 60-min Post-Stimulation,Cortisol 60 min Post
+CORTISOL_AM,AM Cortisol,Cortisol buổi sáng
+AFP,Alpha-Fetoprotein,AFP
+AFP_FLUID,Alpha-Fetoprotein (Fluid),AFP (Dịch)
+AKI_MARKER,AKI Marker (Nephrocheck),Nephrocheck
+A1AT,Alpha-1-Antitrypsin,Alpha-1-Antitrypsin
+ALT,Alanine Aminotransferase,"ALT, SGPT"
+AST,Aspartate Aminotransferase,"AST, SGOT"
+ACETAMINOPHEN,Acetaminophen,"Acetaminophen, Paracetamol"
+ALBUMIN,Albumin,"Albumin, ALB"
+ALBUMIN_FLUID,Albumin (Fluid),Albumin (Dịch)
+ALBUMIN_URINE_RATE,Albumin Urine Excretion Rate,Tốc độ thải Albumin nước tiểu
+ALBUMIN_CREATININE_RATIO,Albumin/Creatinine Ratio (Urine),Tỷ lệ Albumin/Creatinine nước tiểu
+ALDOLASE,Aldolase,Aldolase
+ALDOSTERONE,Aldosterone,Aldosterone
+ALDOSTERONE_RENIN_RATIO,Aldosterone/Renin Ratio,Tỷ lệ Aldosterone/Renin
+ALP,Alkaline Phosphatase,"ALP, Alk Phos"
+ALP_FLUID,Alkaline Phosphatase (Fluid),ALP (Dịch)
+ALP_LIVER,Alkaline Phosphatase (Liver),ALP (Gan)
+ALP_BONE,Alkaline Phosphatase (Bone),ALP (Xương)
+ALP_MACRO,Alkaline Phosphatase (Macro),ALP (Macro)
+ALP_INTESTINAL,Alkaline Phosphatase (Intestinal),ALP (Ruột)
+AMIKACIN_POST,Amikacin (Post-dose),Amikacin (Sau liều)
+AMIKACIN_PRE,Amikacin (Pre-dose),"Amikacin (Trước liều, Trough)"
+AMIKACIN_RANDOM,Amikacin (Random),Amikacin (Ngẫu nhiên)
+AMMONIA,Ammonia,Ammonia
+AMYLASE,Amylase,"Amylase, AMY"
+AMYLASE_FLUID,Amylase (Fluid),Amylase (Dịch)
+AMYLASE_URINE_RANDOM,Amylase (Urine Random),Amylase (Nước tiểu ngẫu nhiên)
+AMYLASE_URINE_TIMED,Amylase (Urine Timed),Amylase (Nước tiểu định thời)
+ANTI_CCP,Anti-CCP,Anti-CCP
+ANTI_DNA,Anti-DNA,Anti-DNA (dsDNA)
+ASO,Antistreptolysin O,ASO
+BNP,B-type Natriuretic Peptide,BNP
+NT_PROBNP,N-terminal pro-BNP,NT-proBNP
+PH_ART,Arterial pH,pH (Động mạch)
+PH_VEN,Venous pH,pH (Tĩnh mạch)
+PH_PA,Pulmonary Artery pH,pH (Động mạch phổi)
+PCO2_ART,Arterial pCO2,pCO2 (Động mạch)
+PCO2_VEN,Venous pCO2,pCO2 (Tĩnh mạch)
+PCO2_PA,Pulmonary Artery pCO2,pCO2 (Động mạch phổi)
+PO2_ART,Arterial pO2,pO2 (Động mạch)
+PO2_VEN,Venous pO2,pO2 (Tĩnh mạch)
+PO2_PA,Pulmonary Artery pO2,pO2 (Động mạch phổi)
+HCO3,Bicarbonate,"HCO3, CO2"
+HCO3_GAS,Bicarbonate (Blood Gas),HCO3 (Khí máu)
+BASE_EXCESS,Base Excess,Kiềm dư
+O2SAT_ART,Arterial O2 Saturation,"SaO2, O2 Sat (Động mạch)"
+O2SAT_VEN,Venous O2 Saturation,"SvO2, O2 Sat (Tĩnh mạch)"
+O2SAT_PA,Pulmonary Artery O2 Saturation,"O2 Sat (Động mạch phổi)"
+O2SAT_CALC_ART,"O2 Saturation (Calculated, Arterial)",O2 Sat tính toán (Động mạch)
+O2SAT_CALC_VEN,"O2 Saturation (Calculated, Venous)",O2 Sat tính toán (Tĩnh mạch)
+O2SAT_CALC_PA,"O2 Saturation (Calculated, PA)",O2 Sat tính toán (ĐM phổi)
+B2M,Beta-2-Microglobulin,B2M
+B2_GLYCO_IGA,Beta 2 Glycoprotein IgA,Beta 2 Glycoprotein IgA
+B2_GLYCO_IGG,Beta 2 Glycoprotein IgG,Beta 2 Glycoprotein IgG
+B2_GLYCO_IGM,Beta 2 Glycoprotein IgM,Beta 2 Glycoprotein IgM
+HCG,Human Chorionic Gonadotropin,"hCG, Beta HCG"
+HCG_FLUID,HCG (Fluid/CSF),HCG (Dịch/Dịch não tủy)
+HCG_PREGNANCY,hCG (Pregnancy Test),Thử thai
+HCG_TUMOR,hCG (Tumor Marker),hCG (Marker ung thư)
+BETA_HYDROXYBUTYRATE,Beta Hydroxybutyrate,Beta Hydroxybutyrate
+BILI_DIRECT,Bilirubin (Direct),"Bilirubin trực tiếp, DBil"
+BILI_TOTAL,Bilirubin (Total),"Bilirubin toàn phần, T.Bili"
+BILI_FLUID,Bilirubin (Fluid),Bilirubin (Dịch)
+BUN,Blood Urea Nitrogen,"BUN, Ure"
+BUN_POST,BUN (Post-dialysis),BUN (Sau lọc máu)
+BUN_PRE,BUN (Pre-dialysis),BUN (Trước lọc máu)
+BUN_CREATININE_RATIO,BUN/Creatinine Ratio,Tỷ lệ BUN/Creatinine
+C_PEPTIDE,C-Peptide,C-Peptide
+C3,Complement C3,C3
+C4,Complement C4,C4
+CA15_3,Cancer Antigen 15-3,CA 15-3
+CA19_9,Cancer Antigen 19-9,CA 19-9
+CA19_9_FLUID,CA 19-9 (Fluid),CA 19-9 (Dịch)
+CA125,Cancer Antigen 125,CA 125
+CA125_FLUID,CA 125 (Fluid),CA 125 (Dịch)
+CEA,Carcinoembryonic Antigen,CEA
+CEA_FLUID,CEA (Fluid),CEA (Dịch)
+CK,Creatine Kinase,CK
+CKMB,CK-MB,CK-MB
+CKMB_RI,CK-MB Relative Index,Chỉ số CK-MB
+CO2_URINE_RANDOM,CO2 (Urine Random),CO2 (Nước tiểu ngẫu nhiên)
+CO2_FLUID,CO2 (Fluid),CO2 (Dịch)
+CRP,C-Reactive Protein,CRP
+CRP_HS,High-Sensitivity CRP,"CRP siêu nhạy, hsCRP"
+CAFFEINE,Caffeine,Caffeine
+CALCIUM_TOTAL,Calcium (Total),"Canxi toàn phần, Ca, Ca2+"
+CALCIUM_IONIZED,Calcium (Ionized),Canxi ion hóa
+CALCIUM_CORRECTED,Calcium (Corrected),Canxi hiệu chỉnh
+CALCIUM_IONIZED_PH,pH (for Ionized Calcium),pH (cho Canxi ion hóa)
+CALCIUM_URINE_RANDOM,Calcium (Urine Random),Canxi (Nước tiểu ngẫu nhiên)
+CALCIUM_URINE_TIMED,Calcium (Urine Timed),Canxi (Nước tiểu 24h)
+CARBAMAZEPINE,Carbamazepine,Carbamazepine
+CARBOXYHEMOGLOBIN,Carboxyhemoglobin,COHb
+CARDIOLIPIN_IGG,Cardiolipin IgG,Cardiolipin IgG
+CARDIOLIPIN_IGM,Cardiolipin IgM,Cardiolipin IgM
+NOREPINEPHRINE_URINE,Norepinephrine (Urine),Norepinephrine (Nước tiểu)
+EPINEPHRINE_URINE,Epinephrine (Urine),Epinephrine (Nước tiểu)
+DOPAMINE_URINE,Dopamine (Urine),Dopamine (Nước tiểu)
+CERULOPLASMIN,Ceruloplasmin,Ceruloplasmin
+CHLORIDE,Chloride,"Clo, Cl, Cl-"
+CHLORIDE_FLUID,Chloride (Fluid),Chloride (Dịch)
+CHLORIDE_BLOOD,Chloride (Blood),Chloride (Máu)
+CHLORIDE_URINE_RANDOM,Chloride (Urine Random),Chloride (Nước tiểu ngẫu nhiên)
+CHLORIDE_URINE_TIMED,Chloride (Urine Timed),Chloride (Nước tiểu 24h)
+CHOLESTEROL,Cholesterol (Total),"Cholesterol toàn phần, CHOL, TC"
+CHOLESTEROL_FLUID,Cholesterol (Fluid),Cholesterol (Dịch)
+METHEMOGLOBIN,Methemoglobin,MetHb
+CREATININE,Creatinine,"Creatinin, CREA, SCr"
+CREATININE_FLUID,Creatinine (Fluid),Creatinine (Dịch)
+CREATININE_CLEARANCE,Creatinine Clearance,"Độ thanh thải Creatinin, CrCl"
+EGFR,"Estimated Glomerular Filtration Rate,eGFR", Mức lọc cầu thận ước tính
+CREATININE_URINE_RANDOM,Creatinine (Urine Random),Creatinine (Nước tiểu ngẫu nhiên)
+CREATININE_URINE_TIMED,Creatinine (Urine Timed),Creatinine (Nước tiểu 24h)
+CRYOGLOBULIN,Cryoglobulin,Cryoglobulin
+CYCLOSPORINE,Cyclosporine,Cyclosporine
+DHEA_S,DHEA Sulfate,DHEA-S
+DIGOXIN,Digoxin,Digoxin
+SODIUM,Sodium,"Natri, Na, Na+"
+SODIUM_FLUID,Sodium (Fluid),Sodium (Dịch)
+POTASSIUM,Potassium,"Kali, K, K+"
+POTASSIUM_FLUID,Potassium (Fluid),Potassium (Dịch)
+ANION_GAP,Anion Gap,Khoảng trống Anion
+SODIUM_URINE_RANDOM,Sodium (Urine Random),Sodium (Nước tiểu ngẫu nhiên)
+POTASSIUM_URINE_RANDOM,Potassium (Urine Random),Potassium (Nước tiểu ngẫu nhiên)
+POTASSIUM_URINE_TIMED,Potassium (Urine Timed),Potassium (Nước tiểu 24h)
+SODIUM_URINE_TIMED,Sodium (Urine Timed),Sodium (Nước tiểu 24h)
+ERYTHROPOIETIN,Erythropoietin,"Erythropoietin, EPO"
+ESTRADIOL,Estradiol,"Estradiol, E2"
+ESTRIOL_UNCONJ,Estriol (Unconjugated),Estriol không liên hợp
+ETHANOL,Ethanol,"Ethanol, Cồn"
+ETHYLENE_GLYCOL,Ethylene Glycol,Ethylene Glycol
+FSH,Follicle-Stimulating Hormone,FSH
+FERRITIN,Ferritin,Ferritin
+FOLATE,Folate (Serum),Folate (Huyết thanh)
+FOLATE_RBC,Folate (RBC),Folate (Hồng cầu)
+FREE_KAPPA_SERUM,Free Kappa Light Chains (Serum),Kappa tự do (Huyết thanh)
+FREE_LAMBDA_SERUM,Free Lambda Light Chains (Serum),Lambda tự do (Huyết thanh)
+KAPPA_LAMBDA_RATIO_SERUM,Kappa/Lambda Ratio (Serum),Tỷ lệ Kappa/Lambda (Huyết thanh)
+FREE_KAPPA_URINE,Free Kappa Light Chains (Urine),Kappa tự do (Nước tiểu)
+FREE_LAMBDA_URINE,Free Lambda Light Chains (Urine),Lambda tự do (Nước tiểu)
+KAPPA_LAMBDA_RATIO_URINE,Kappa/Lambda Ratio (Urine),Tỷ lệ Kappa/Lambda (Nước tiểu)
+G6PD,G6PD,G6PD
+GGT,Gamma-Glutamyl Transpeptidase,"GGT, GGTP"
+GASTRIN,Gastrin,Gastrin
+GENTAMICIN_POST,Gentamicin (Post-dose),Gentamicin (Sau liều)
+GENTAMICIN_PRE,Gentamicin (Pre-dose),"Gentamicin (Trước liều, Trough)"
+GENTAMICIN_RANDOM,Gentamicin (Random),Gentamicin (Ngẫu nhiên)
+GENTAMICIN_FLUID,Gentamicin (Fluid),Gentamicin (Dịch)
+GLIADIN_IGA,Gliadin (deamidated) IgA,Gliadin IgA
+GLIADIN_IGG,Gliadin (deamidated) IgG,Gliadin IgG
+GLUCOSE,Glucose,"Đường huyết, GLU"
+GLUCOSE_2H_PP,Glucose 2-Hour Postprandial,Glucose 2 giờ sau ăn
+GLUCOSE_CSF,Glucose (CSF),Glucose (Dịch não tủy)
+GLUCOSE_FASTING,Glucose (Fasting),Glucose (Đói)
+GLUCOSE_FLUID,Glucose (Fluid),Glucose (Dịch)
+GLUCOSE_RANDOM,Glucose (Random),Glucose (Ngẫu nhiên)
+GLUCOSE_URINE,Glucose (Urine),Glucose (Nước tiểu)
+GLUCOSE_URINE_RANDOM,Glucose (Urine Random),Glucose (Nước tiểu ngẫu nhiên)
+GLUCOSE_URINE_TIMED,Glucose (Urine Timed),Glucose (Nước tiểu 24h)
+GROWTH_HORMONE,Growth Hormone,"Hormon tăng trưởng, GH"
+HDL,HDL Cholesterol,HDL-C
+HAPTOGLOBIN,Haptoglobin,Haptoglobin
+HGB,Hemoglobin,"Huyết sắc tố, Hb, Hgb"
+HBA1C,Hemoglobin A1c,HbA1c
+HBA2,Hemoglobin A2,HbA2
+HBF,Hemoglobin F (Fetal),HbF
+HEMOGLOBIN_FREE_SERUM,Free Hemoglobin (Serum),Hemoglobin tự do (Huyết thanh)
+HBA_PERCENT,Hemoglobin A (%),Phần trăm HbA
+HBF_PERCENT,Hemoglobin F (%),Phần trăm HbF
+HBS_PERCENT,Hemoglobin S (%),Phần trăm HbS
+HBA2_PERCENT,Hemoglobin A2 (%),Phần trăm HbA2
+HBC_PERCENT,Hemoglobin C (%),Phần trăm HbC
+HB_OTHER_PERCENT,Other Hemoglobin (%),Hemoglobin khác (%)
+HEPB_SURFACE_AB,Hepatitis B Surface Antibody,HBsAb
+HIV_ABAG,HIV-1/-2 Ab/Ag,HIV-1/-2 Ab/Ag
+HOMOCYSTEINE,Homocysteine,Homocysteine
+HVA_URINE,HVA (Urine),HVA (Nước tiểu)
+HVA_URINE_TIMED,HVA (Urine Timed),HVA (Nước tiểu 24h)
+HVA_RATIO,HVA Ratio (Urine),Tỷ lệ HVA (Nước tiểu)
+IGA,Immunoglobulin A,IgA
+IGG,Immunoglobulin G,IgG
+IGM,Immunoglobulin M,IgM
+IGD,Immunoglobulin D,IgD
+IGE,Immunoglobulin E,IgE
+IGF1,IGF-1,IGF-1
+IGG_CSF,IgG (CSF),IgG (Dịch não tủy)
+IGG1,IgG Subclass 1,IgG1
+IGG2,IgG Subclass 2,IgG2
+IGG3,IgG Subclass 3,IgG3
+IGG4,IgG Subclass 4,IgG4
+IGG_INDEX,IgG Index,Chỉ số IgG
+IGG_SYNTHESIS_RATE,IgG Synthesis Rate,Tốc độ tổng hợp IgG
+ALBUMIN_CSF,Albumin (CSF),Albumin (Dịch não tủy)
+ALBUMIN_SERUM,Albumin (Serum),Albumin (Huyết thanh)
+INSULIN,Insulin,Insulin
+IL6,Interleukin-6,IL-6
+IRON,Iron (Serum),"Sắt huyết thanh, Fe"
+UIBC,Unsaturated Iron Binding Capacity,UIBC
+TIBC,Total Iron Binding Capacity,TIBC
+IRON_SATURATION,Iron Saturation,"Độ bão hòa sắt, TSAT"
+OLIGOCLONAL_BANDS,Oligoclonal Bands (CSF),Dải oligoclonal (Dịch não tủy)
+ISOPROPANOL,Isopropanol,Isopropanol
+LD,Lactate Dehydrogenase,"LDH, LD"
+LD_CSF,LD (CSF),LD (Dịch não tủy)
+LD_FLUID,LD (Fluid),LD (Dịch)
+LDL,LDL Cholesterol,LDL-C
+LDL_MEASURED,LDL (Measured),LDL (Đo trực tiếp)
+LDL_CALC,LDL (Calculated),LDL (Tính toán)
+LH,Luteinizing Hormone,LH
+LACTATE_CSF,Lactate (CSF),Lactate (Dịch não tủy)
+LACTATE_ART_BLOOD,Lactate (Arterial Blood),Lactate (Máu động mạch)
+LACTATE_VEN_BLOOD,Lactate (Venous Blood),Lactate (Máu tĩnh mạch)
+LACTATE_ART_PLASMA,Lactate (Arterial Plasma),Lactate (Huyết tương động mạch)
+LACTATE_VEN_PLASMA,Lactate (Venous Plasma),Lactate (Huyết tương tĩnh mạch)
+LAMOTRIGINE,Lamotrigine,Lamotrigine
+LEAD_BLOOD,Lead (Blood),Chì (Máu)
+LEAD_URINE_RANDOM,Lead (Urine Random),Chì (Nước tiểu ngẫu nhiên)
+LIDOCAINE,Lidocaine,Lidocaine
+LIPASE,Lipase,"Lipase, LIP"
+LIPASE_FLUID,Lipase (Fluid),Lipase (Dịch)
+TRIGLYCERIDES,Triglycerides,"Triglycerid, TG"
+CHOL_HDL_RATIO,Total Cholesterol/HDL Ratio,Tỷ lệ Cholesterol/HDL
+LITHIUM,Lithium,Lithium
+MAGNESIUM,Magnesium,"Magie, Mg, Mg2+"
+MAGNESIUM_URINE_RANDOM,Magnesium (Urine Random),Magie (Nước tiểu ngẫu nhiên)
+MAGNESIUM_URINE_TIMED,Magnesium (Urine Timed),Magie (Nước tiểu 24h)
+METHANOL,Methanol,Methanol
+METHOTREXATE,Methotrexate,Methotrexate
+MYOGLOBIN,Myoglobin,Myoglobin
+NGAL_URINE,NGAL (Urine),NGAL (Nước tiểu)
+OSMOLALITY_FLUID,Osmolality (Fluid),Áp lực thẩm thấu (Dịch)
+OSMOLALITY_SERUM,Osmolality (Serum),Áp lực thẩm thấu (Huyết thanh)
+OSMOLALITY_URINE_RANDOM,Osmolality (Urine Random),Áp lực thẩm thấu (Nước tiểu ngẫu nhiên)
+OSMOLALITY_URINE_TIMED,Osmolality (Urine Timed),Áp lực thẩm thấu (Nước tiểu 24h)
+PH_FLUID,pH (Fluid),pH (Dịch)
+PH_GASTRIC,pH (Gastric),pH (Dịch vị)
+PH_STOOL,pH (Stool),pH (Phân)
+PH_URINE,pH (Urine),pH (Nước tiểu)
+PROTEIN_URINE,Protein (Urine),"Protein (Nước tiểu), PRO"
+PROTEIN_CREATININE_RATIO_URINE,Protein/Creatinine Ratio (Urine),Tỷ lệ Protein/Creatinine (Nước tiểu)
+PSA,Prostate-Specific Antigen,PSA
+PSA_FREE,Free PSA,PSA tự do
+PSA_PERCENT_FREE,Percent Free PSA,Phần trăm PSA tự do
+PTH,Parathyroid Hormone (Intact),PTH
+PENTOBARBITAL,Pentobarbital,Pentobarbital
+PHENOBARBITAL,Phenobarbital,Phenobarbital
+PHENYTOIN,Phenytoin,Phenytoin
+PHOSPHORUS,Phosphorus,"Phospho, PO4"
+PHOSPHORUS_URINE_RANDOM,Phosphorus (Urine Random),Phospho (Nước tiểu ngẫu nhiên)
+PHOSPHORUS_URINE_TIMED,Phosphorus (Urine Timed),Phospho (Nước tiểu 24h)
+POTASSIUM_BLOOD,Potassium (Blood),Kali (Máu)
+PREALBUMIN,Prealbumin,Prealbumin
+PROCAINAMIDE,Procainamide,Procainamide
+NAPA,NAPA (Procainamide metabolite),NAPA
+PROCAINAMIDE_NAPA_SUM,Procainamide + NAPA,Tổng Procainamide + NAPA
+PROCALCITONIN,Procalcitonin,"Procalcitonin, PCT"
+PROGESTERONE,Progesterone,Progesterone
+PROLACTIN,Prolactin,Prolactin
+PROTEIN_CSF,Protein (CSF),Protein (Dịch não tủy)
+SPE_ALBUMIN,SPE Albumin,Điện di Albumin
+SPE_ALPHA1,SPE Alpha-1,Điện di Alpha-1
+SPE_ALPHA2,SPE Alpha-2,Điện di Alpha-2
+SPE_BETA,SPE Beta,Điện di Beta
+SPE_BETA1,SPE Beta-1,Điện di Beta-1
+SPE_BETA2,SPE Beta-2,Điện di Beta-2
+SPE_GAMMA,SPE Gamma,Điện di Gamma
+SPE_TOTAL_PROTEIN,SPE Total Protein,Điện di Protein toàn phần
+PROTEIN_ELP_URINE,Protein Electrophoresis (Urine),Điện di Protein (Nước tiểu)
+GLOBULIN_ELP_URINE,Globulin (Urine Electrophoresis),Globulin (Điện di nước tiểu)
+ALBUMIN_ELP_URINE,Albumin (Urine Electrophoresis),Albumin (Điện di nước tiểu)
+M_PROTEIN_URINE,M Protein (Urine),M Protein (Nước tiểu)
+M_PROTEIN_2_URINE,2nd M Protein (Urine),M Protein thứ 2 (Nước tiểu)
+PROTEIN_FLUID,Protein (Fluid),Protein (Dịch)
+PROTEIN_URINE_RANDOM,Protein (Urine Random),Protein (Nước tiểu ngẫu nhiên)
+PROTEIN_URINE_TIMED,Protein (Urine Timed),Protein (Nước tiểu 24h)
+RENIN_DIRECT,Renin (Direct),Renin (Trực tiếp)
+RHEUMATOID_FACTOR,Rheumatoid Factor,"Yếu tố dạng thấp, RF"
+RUBELLA_IGG,Rubella IgG,Rubella IgG
+SALICYLATE,Salicylate,Salicylate
+SIROLIMUS,Sirolimus,Sirolimus
+SODIUM_BLOOD,Sodium (Blood),Natri (Máu)
+SWEAT_CHLORIDE,Sweat Chloride,Chloride mồ hôi
+T3_FREE,Free T3,FT3
+T3_TOTAL,Total T3,T3 toàn phần
+T4_FREE,Free T4,FT4
+T4_TOTAL,Total T4,T4 toàn phần
+T_UPTAKE,T Uptake,T Uptake
+FTI,Free Thyroxine Index,FTI
+TSH,Thyroid Stimulating Hormone,TSH
+TACROLIMUS,Tacrolimus,"Tacrolimus, FK506"
+TESTOSTERONE,Testosterone,Testosterone
+THEOPHYLLINE,Theophylline,Theophylline
+THYROGLOBULIN,Thyroglobulin,"Thyroglobulin, Tg"
+THYROGLOBULIN_AB,Thyroglobulin Antibody,Anti-Tg
+TOBRAMYCIN_POST,Tobramycin (Post-dose),Tobramycin (Sau liều)
+TOBRAMYCIN_PRE,Tobramycin (Pre-dose),"Tobramycin (Trước liều, Trough)"
+TOBRAMYCIN_RANDOM,Tobramycin (Random),Tobramycin (Ngẫu nhiên)
+TOPIRAMATE,Topiramate,Topiramate
+CH50,Total Complement (CH50),CH50
+TOTAL_PROTEIN,Total Protein,"Protein toàn phần, TP"
+TPO_AB,Thyroid Peroxidase Antibody,Anti-TPO
+TRANSFERRIN,Transferrin,Transferrin
+TRIGLYCERIDE_FLUID,Triglyceride (Fluid),Triglyceride (Dịch)
+TROPONIN_I,Troponin I,TnI
+TROPONIN_T,Troponin T,TnT
+TSH_PRE_TRH,TSH (Pre-TRH),TSH (Trước TRH)
+TSH_20MIN_POST_TRH,TSH (20 min Post-TRH),TSH (20 phút sau TRH)
+TSH_60MIN_POST_TRH,TSH (60 min Post-TRH),TSH (60 phút sau TRH)
+TTG_IGA,TTG IgA,TTG IgA
+TTG_IGG,TTG IgG,TTG IgG
+UUN_URINE_RANDOM,Urine Urea Nitrogen (Random),UUN (Nước tiểu ngẫu nhiên)
+UUN_URINE_TIMED,Urine Urea Nitrogen (Timed),UUN (Nước tiểu 24h)
+UREA_NITROGEN_FLUID,Urea Nitrogen (Fluid),Ure (Dịch)
+URIC_ACID_FLUID,Uric Acid (Fluid),Acid Uric (Dịch)
+URIC_ACID_URINE_RANDOM,Uric Acid (Urine Random),Acid Uric (Nước tiểu ngẫu nhiên)
+URIC_ACID_URINE_TIMED,Uric Acid (Urine Timed),Acid Uric (Nước tiểu 24h)
+VALPROIC_ACID,Valproic Acid,Acid Valproic
+VANCOMYCIN_FLUID,Vancomycin (Fluid),Vancomycin (Dịch)
+VANCOMYCIN_POST,Vancomycin (Post-dose),Vancomycin (Sau liều)
+VANCOMYCIN_PRE,Vancomycin (Pre-dose),"Vancomycin (Trước liều, Trough)"
+VANCOMYCIN_RANDOM,Vancomycin (Random),Vancomycin (Ngẫu nhiên)
+VITAMIN_B12,Vitamin B12,Vitamin B12
+VITAMIN_D_25_OH,25-OH Vitamin D (Total),25-OH Vitamin D
+"VITAMIN_D_1_25,1","25-Dihydroxyvitamin D,1","25-Dihydroxyvitamin D"
+VMA_URINE_TIMED,VMA (Urine Timed),VMA (Nước tiểu 24h)
+VMA_RATIO,VMA Ratio (Urine),Tỷ lệ VMA (Nước tiểu)
+ACETONE,Acetone,Acetone
+AMPHETAMINES_URINE_SCREEN,Amphetamines Screen (Urine),Sàng lọc Amphetamines (Nước tiểu)
+BARBITURATES_URINE_SCREEN,Barbiturates Screen (Urine),Sàng lọc Barbiturates (Nước tiểu)
+BENZODIAZEPINES_URINE_SCREEN,Benzodiazepines Screen (Urine),Sàng lọc Benzodiazepines (Nước tiểu)
+BUPRENORPHINE_URINE_SCREEN,Buprenorphine Screen (Urine),Sàng lọc Buprenorphine (Nước tiểu)
+CANNABINOIDS_URINE_SCREEN,Cannabinoids Screen (Urine),Sàng lọc Cannabinoids (Nước tiểu)
+COCAINE_URINE_SCREEN,Cocaine Screen (Urine),Sàng lọc Cocaine (Nước tiểu)
+OPIATES_URINE_SCREEN,Opiates Screen (Urine),Sàng lọc Opiates (Nước tiểu)
+OXYCODONE_URINE_SCREEN,Oxycodone Screen (Urine),Sàng lọc Oxycodone (Nước tiểu)
+PCP_URINE_SCREEN,PCP Screen (Urine),Sàng lọc PCP (Nước tiểu)
+METHADONE_URINE_SCREEN,Methadone Screen (Urine),Sàng lọc Methadone (Nước tiểu)
+PROPOXYPHENE_URINE_SCREEN,Propoxyphene Screen (Urine),Sàng lọc Propoxyphene (Nước tiểu)
+ESR,Erythrocyte Sedimentation Rate,"Tốc độ máu lắng, ESR"
+D_DIMER,D-Dimer,D-Dimer
+RBC,Red Blood Cell Count,"Hồng cầu, RBCs"
+PLT,Platelet Count,"Tiểu cầu, PLT"
+LYM_PERCENT,Lymphocyte Percentage,"Lymphocyte %, LYM%"
+NEU_PERCENT,Neutrophil Percentage,"Neutrophil %, NEU%"
+PT,Prothrombin Time,"Thời gian Prothrombin, PT"
+INR,International Normalized Ratio,INR
+FIBRINOGEN,Fibrinogen,"Fibrinogen, FIB"
+APTT,Activated Partial Thromboplastin Time,aPTT
+PTT,Partial Thromboplastin Time,PTT
+LVEF,Left Ventricular Ejection Fraction,"Phân suất tống máu thất trái, LVEF"
+QTC,Corrected QT Interval,Khoảng QT hiệu chỉnh
+ABO_RH,ABO/Rh(D) Grouping,Nhóm máu ABO/Rh
+ANTIBODY_SCREEN,Antibody Screen,Sàng lọc kháng thể
+RBC_PHENOTYPE,RBC Antigen Phenotype,Kiểu hình kháng nguyên hồng cầu
+LEUKOCYTE_ESTERASE_URINE,Leukocyte Esterase (Urine),Leukocyte Esterase (Nước tiểu)
+NITRITE_URINE,Nitrite (Urine),Nitrite (Nước tiểu)
+BLOOD_URINE,Blood (Urine),Máu (Nước tiểu)
+KETONES_URINE,Ketones (Urine),Ketones (Nước tiểu)
+BILIRUBIN_URINE,Bilirubin (Urine),Bilirubin (Nước tiểu)
+SG_URINE,Specific Gravity (Urine),Tỷ trọng (Nước tiểu)
+HCT,Hematocrit,HCT
+WBC,White Blood Cell Count,WBC
+NEU_ABS,Absolute Neutrophil Count,Neutrophils Abs
+NEU_BANDS,Band Neutrophils,Neutrophil Bands
+BASO_ABS,Absolute Basophil Count,Basophils Abs
+EOS_ABS,Absolute Eosinophil Count,Eosinophils Abs
+LYM_ABS,Absolute Lymphocyte Count,Lymphocytes Abs
+MONO_ABS,Absolute Monocyte Count,Monocytes Abs
+MCH,Mean Corpuscular Hemoglobin,MCH
+MCHC,Mean Corpuscular Hemoglobin Concentration,MCHC
+MCV,Mean Corpuscular Volume,MCV
+RETICULOCYTES,Reticulocyte Count,Retic
+URIC_ACID,Uric Acid,UA
+CO2,Carbon Dioxide (Total CO2),CO2
+RBC_URINE,Red Blood Cells (Urine),RBC Urine
+WBC_URINE,White Blood Cells (Urine),WBC Urine
+HCO3_ART,Bicarbonate (Arterial),HCO3 (Art)
+HCO3_VEN,Bicarbonate (Venous),HCO3 (Ven)

@@ -1,0 +1,5 @@
+SystemLogPath=.\LogSystem\${date:format=yyyy}\${date:format=MM}\${date:format=dd}\SystemLogNew.log
+UsrLogPath=.\Ultils\${date:format=yyyy}\${date:format=MM}\${date:format=dd}\UsrLog.log
+DeviceLogPath=.\Ultils\${date:format=yyyy}\${date:format=MM}\${date:format=dd}\DeviceLog.log
+APIConfigPath=..\APIConfig.txt
+APIConfigPort=5000

@@ -1,0 +1,57 @@
+{
+  "decoder_groups": {
+    "ASTM": ["ASTM", "Cobas6000", "cobas6000", "XN1000", "CA600", "CA6002"],
+    "HL7": ["HL7"],
+    "DEKAPHAN_LAURA": ["DEKAPHAN_LAURA"],
+    "ERBALYTE": ["Erba_Lyte"]
+  },
+  "astm_rules": {
+    "tsreq": {
+      "detectors": [
+        { "type": "record_present", "record": "Q" }
+      ]
+    },
+    "barcode": {
+      "sources": [
+        { "record": "Q", "field": 3, "subcomponent": 3, "trimSpaces": true },
+        { "record": "O", "field": 3, "trimSpaces": true }
+      ]
+    }
+  },
+  "astm_overrides": {
+    "Cobas6000": {
+      "barcode": {
+        "sources": [
+          { "record": "Q", "field": 3, "subcomponent": 3, "trimSpaces": true },
+          { "record": "O", "field": 3, "trimSpaces": true }
+        ]
+      }
+    },
+    "cobas6000": {
+      "barcode": {
+        "sources": [
+          { "record": "Q", "field": 3, "subcomponent": 3, "trimSpaces": true },
+          { "record": "O", "field": 3, "trimSpaces": true }
+        ]
+      }
+    },
+    "CA6002": {
+      "barcode": {
+        "sources": [
+          { "record": "R", "field": 2, "regex": "(\\d{6,})" },
+          { "record": "R", "field": 3, "regex": "(\\d{6,})" },
+          { "record": "O", "field": 3, "trimSpaces": true }
+        ]
+      }
+    },
+    "CA600": {
+      "barcode": {
+        "sources": [
+          { "record": "R", "field": 2, "regex": "(\\d{6,})" },
+          { "record": "R", "field": 3, "regex": "(\\d{6,})" },
+          { "record": "O", "field": 3, "trimSpaces": true }
+        ]
+      }
+    }
+  }
+}

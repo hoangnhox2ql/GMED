@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="9.0.6" />
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="9.0.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WebTichHop\WebTichHop.csproj" />
+  </ItemGroup>
+  <Target Name="CopyWebTichHop" AfterTargets="Publish">
+    <ItemGroup>
+      <!-- Copy the self-contained publish output (with native libs and config) -->
+      <WebTichHopOutput Include="$(ProjectDir)..\WebTichHop\bin\$(Configuration)\net8.0\$(RuntimeIdentifier)\publish\**\*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(WebTichHopOutput)" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
+  </Target>
+
+</Project>

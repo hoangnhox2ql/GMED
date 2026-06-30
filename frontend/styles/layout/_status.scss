@@ -1,0 +1,47 @@
+.lis-status,
+.key-status,
+.device-status {
+    border-radius: var(--border-radius);
+    padding: .2rem .5rem;
+    letter-spacing: .3px;
+}
+
+.device-status {
+    background: #E0E0E0;
+    color: #333333;
+
+    &.device-active {
+        background: #B3E5FC;
+        color: #23547B;
+    }
+
+    &.device-inactive {
+        background: #FFCDD2;
+        color: #C63737;
+    }
+
+    &.device-notchecked {
+        background: #ECCFFF;
+        color: #694382;
+    }
+
+    &.device-checking {
+        background: #C8E6C9;
+        color: #256029;
+    }
+}
+
+.key-status {
+    background: #E0E0E0;
+    color: #333333;
+
+    &.key-use {
+        background: #B3E5FC;
+        color: #23547B;
+    }
+
+    &.key-unuse {
+        background: #FFCDD2;
+        color: #C63737;
+    }
+}

@@ -1,0 +1,107 @@
+# Containerised DEVELOPMENT stack with hot-reload — no host Node needed.
+# Source is bind-mounted; backend runs nodemon, frontend runs `next dev` (webpack).
+# File watching uses polling so changes propagate across the bind mount.
+#
+#   docker compose -f docker-compose.dev.yml up        # first run builds the dev images
+#
+# Edit files on the host → they reload inside the containers.
+# For the production / QA-release stack use docker-compose.prod.yml instead.
+name: lis-dev
+
+services:
+  mongo:
+    image: mongo:8.0
+    hostname: mongo
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--port", "27017"]
+    volumes:
+      - mongo_data:/data/db
+    ports:
+      - "${MONGO_PORT:-27018}:27017" # host access for inspection (27017 may be taken by a host mongo)
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  mongo-setup:
+    image: mongo:8.0
+    depends_on:
+      mongo:
+        condition: service_healthy
+    restart: "no"
+    entrypoint: ["bash", "-c"]
+    command:
+      - |
+        mongosh --host mongo:27017 --quiet --eval '
+          var host = "mongo:27017";
+          try {
+            rs.status();
+            var cfg = rs.conf();
+            if (cfg.members[0].host !== host) { cfg.members[0].host = host; rs.reconfig(cfg, { force: true }); print("reconfigured"); }
+            else { print("replica set ready"); }
+          } catch (e) { rs.initiate({ _id: "rs0", members: [{ _id: 0, host: host }] }); print("replica set initialised"); }'
+
+  backend:
+    build:
+      context: ./backend
+      target: dev
+    depends_on:
+      mongo-setup:
+        condition: service_completed_successfully
+    environment:
+      NODE_ENV: dev
+      PORT: "8080"
+      MONGO_DB_URI: "mongodb://mongo:27017/lis_dev?replicaSet=rs0"
+      ALLOWED_ORIGINS: "http://localhost:3000"
+      FE_BASE_URL: "http://localhost:3000"
+      # Dev-only secrets — NODE_ENV=dev relaxes the strong-secret checks.
+      JWT: "dev-access-secret-not-for-production"
+      JWT_REFRESH: "dev-refresh-secret-not-for-production"
+      JWT_EXPIRATION: "15m"
+      JWT_REFRESH_EXPIRATION: "30d"
+      # nodemon/chokidar: poll the filesystem so host edits are seen across the bind mount.
+      CHOKIDAR_USEPOLLING: "true"
+    volumes:
+      - ./backend:/app
+      - backend_node_modules:/app/node_modules
+    ports:
+      - "${BACKEND_PORT:-8080}:8080"
+
+  frontend:
+    build:
+      context: ./frontend
+      target: dev
+    depends_on:
+      backend:
+        condition: service_started
+    environment:
+      NODE_ENV: development
+      PORT: "3000"
+      # Runtime browser config (window.__ENV) — same mechanism as prod, read at
+      # request time. In dev `next dev` doesn't bake NEXT_PUBLIC, but we set this
+      # for parity so both stacks exercise the identical runtime-config path.
+      RUNTIME_API_BASE_URL: "http://localhost:${BACKEND_PORT:-8080}/api"
+      # Build-time fallback (used if RUNTIME_API_BASE_URL is unset).
+      NEXT_PUBLIC_API_BASE_URL: "http://localhost:${BACKEND_PORT:-8080}/api"
+      NEXT_PUBLIC_LOGIN_PAGE: "/auth/login"
+      NEXT_PUBLIC_DEBUG: "true"
+      IP_ALLOWED: "localhost"
+      # Server-side BFF (refresh route) reaches the backend on the internal network.
+      INTERNAL_API_BASE_URL: "http://backend:8080/api"
+      # webpack file watcher: poll so host edits trigger HMR across the bind mount.
+      WATCHPACK_POLLING: "true"
+    # next dev with webpack (avoids the Turbopack inotify issues under bind mounts).
+    command: ["npx", "next", "dev", "--webpack", "-p", "3000"]
+    volumes:
+      - ./frontend:/app
+      - frontend_node_modules:/app/node_modules
+      - frontend_next:/app/.next
+    ports:
+      - "${FRONTEND_PORT:-3000}:3000"
+
+volumes:
+  mongo_data:
+  backend_node_modules:
+  frontend_node_modules:
+  frontend_next:

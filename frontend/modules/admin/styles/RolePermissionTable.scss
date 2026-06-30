@@ -1,0 +1,20 @@
+.save-button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px; /* Optional: Adds space between the buttons */
+}
+
+.save-button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px; /* Optional: Adds space above the button */
+}
+.p-datatable-thead{
+    position: sticky;
+}

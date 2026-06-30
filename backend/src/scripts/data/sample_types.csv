@@ -1,0 +1,6 @@
+sample_type_code,type_name,storage_conditions
+BLOOD,Mẫu máu,Bảo quản ở 2-8°C trong tối đa 24 giờ
+SERUM,Mẫu huyết thanh,Bảo quản ở -20°C trong tối đa 3 tháng
+URINE,Mẫu nước tiểu,Bảo quản ở 2-8°C trong tối đa 24 giờ
+SEMEN,Mẫu tinh dịch,Phân tích trong vòng 1 giờ
+FLUID,Mẫu dịch/phết,Bảo quản ở 2-8°C

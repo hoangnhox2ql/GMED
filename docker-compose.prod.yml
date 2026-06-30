@@ -1,0 +1,106 @@
+# Full production stack: MongoDB (single-node replica set, required for the
+# backend's transactions) + backend (Express) + frontend (Next.js).
+#
+#   docker compose --env-file .env.prod -f docker-compose.prod.yml up -d --build
+#
+# See DEPLOY.md for the full walkthrough.
+# Distinct project name so the prod volume/network do not collide with the
+# local dev compose (which initialises the replica set on 127.0.0.1).
+name: lis-prod
+
+services:
+  mongo:
+    image: mongo:8.0
+    hostname: mongo
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--port", "27017"]
+    volumes:
+      - mongo_data:/data/db
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  # One-shot: initialise the replica set with the in-network hostname so the
+  # backend container can discover the primary at mongo:27017.
+  mongo-setup:
+    image: mongo:8.0
+    depends_on:
+      mongo:
+        condition: service_healthy
+    restart: "no"
+    entrypoint: ["bash", "-c"]
+    command:
+      - |
+        mongosh --host mongo:27017 --quiet --eval '
+          var host = "mongo:27017";
+          try {
+            rs.status();
+            var cfg = rs.conf();
+            if (cfg.members[0].host !== host) {
+              cfg.members[0].host = host;
+              rs.reconfig(cfg, { force: true });
+              print("replica-set member host reconfigured to " + host);
+            } else { print("replica set already initialised"); }
+          } catch (e) {
+            rs.initiate({ _id: "rs0", members: [{ _id: 0, host: host }] });
+            print("replica set initialised");
+          }'
+
+  backend:
+    build:
+      context: ./backend
+    image: lis-backend:latest
+    depends_on:
+      mongo-setup:
+        condition: service_completed_successfully
+    env_file:
+      - .env.prod
+    environment:
+      NODE_ENV: prod
+      PORT: "8080"
+      # Internal connection to the replica-set primary (overrides any value in .env.prod).
+      MONGO_DB_URI: "mongodb://mongo:27017/${MONGO_DB_NAME:-lis}?replicaSet=rs0"
+    volumes:
+      - backend_uploads:/app/uploads
+    ports:
+      - "${BACKEND_PORT:-8080}:8080"
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        # Baked into the client bundle at build time → must be browser-reachable.
+        NEXT_PUBLIC_API_BASE_URL: "${NEXT_PUBLIC_API_BASE_URL}"
+        NEXT_PUBLIC_LOGIN_PAGE: "/auth/login"
+        NEXT_PUBLIC_DEBUG: "false"
+        IP_ALLOWED: "${IP_ALLOWED:-localhost}"
+    image: lis-frontend:latest
+    depends_on:
+      backend:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOSTNAME: "0.0.0.0"
+      # Runtime browser config — injected into window.__ENV at request time, so a
+      # single pre-built image can target any environment. OVERRIDES the baked
+      # NEXT_PUBLIC_API_BASE_URL below; change it and restart, no rebuild needed.
+      RUNTIME_API_BASE_URL: "${NEXT_PUBLIC_API_BASE_URL}"
+      # Build-time fallback (baked into the bundle); used only if the runtime var above is unset.
+      NEXT_PUBLIC_API_BASE_URL: "${NEXT_PUBLIC_API_BASE_URL}"
+      NEXT_PUBLIC_LOGIN_PAGE: "/auth/login"
+      NEXT_PUBLIC_DEBUG: "false"
+      IP_ALLOWED: "${IP_ALLOWED:-localhost}"
+      # Server-side BFF (refresh route) reaches the backend on the internal network.
+      INTERNAL_API_BASE_URL: "http://backend:8080/api"
+    ports:
+      - "${FRONTEND_PORT:-3000}:3000"
+    restart: unless-stopped
+
+volumes:
+  mongo_data:
+  backend_uploads:

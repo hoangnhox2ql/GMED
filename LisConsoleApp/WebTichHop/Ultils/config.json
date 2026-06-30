@@ -1,0 +1,14 @@
+{
+  "Database": {
+    "Path": "Ultils/TempDataFolder/results.db"
+  },
+  "Server": {
+    "Url": "",
+    "Key": ""
+  },
+  "Network": {
+    "Timeout": 30,
+    "RetryCount": 3,
+    "RetryDelaySeconds": 5
+  }
+}

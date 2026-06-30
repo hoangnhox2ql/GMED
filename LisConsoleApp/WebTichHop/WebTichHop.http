@@ -1,0 +1,6 @@
+@WebTichHop_HostAddress = http://localhost:5097
+
+GET {{WebTichHop_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

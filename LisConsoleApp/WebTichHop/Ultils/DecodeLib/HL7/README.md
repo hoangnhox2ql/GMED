@@ -1,0 +1,1 @@
+﻿# Dùng để chuyển dữ liệu HL7 thành dữ liệu dạng Json đẩy lên cho server

@@ -1,0 +1,160 @@
+/* Report Components Styles */
+
+/* Date Picker Panel */
+.date-picker-panel {
+    z-index: 1000 !important;
+    min-width: 240px !important;
+    width: auto !important;
+    max-width: 240px !important;
+}
+
+.p-datepicker {
+    padding: 0.4rem;
+    border-radius: 6px;
+    width: auto !important;
+    min-width: 240px !important;
+    max-width: 240px !important;
+}
+
+/* Specific styles for the report filter calendar */
+.report-filter-calendar {
+    font-size: 0.8rem !important;
+    width: 240px !important;
+    max-width: 240px !important;
+}
+
+.p-datepicker-month-view {
+    width: 100% !important;
+}
+
+.p-datepicker table {
+    font-size: 0.75rem;
+    width: 100% !important;
+}
+
+.p-datepicker table td {
+    padding: 0.1rem;
+}
+
+.p-datepicker table td > span {
+    width: 1.6rem;
+    height: 1.6rem;
+}
+
+.p-datepicker .p-datepicker-header {
+    padding: 0.25rem;
+    margin-bottom: 0.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+}
+
+.p-datepicker .p-datepicker-title {
+    margin: 0 auto;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+.p-datepicker .p-datepicker-buttonbar {
+    padding: 0.25rem;
+    margin-top: 0.25rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.p-datepicker .p-datepicker-buttonbar .p-button {
+    font-size: 0.7rem;
+    padding: 0.25rem 0.4rem;
+}
+
+/* Fix for month picker */
+.p-monthpicker {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100% !important;
+    max-width: 240px !important;
+}
+
+.p-monthpicker-month {
+    width: 33.33% !important;
+    text-align: center;
+    padding: 0.25rem 0;
+    font-size: 0.75rem;
+}
+
+/* Mobile Responsive Adjustments */
+@media screen and (max-width: 768px) {
+    .p-datepicker-touch-ui {
+        min-width: 80vw !important;
+    }
+
+    .p-datepicker-touch-ui .p-datepicker {
+        width: 100%;
+    }
+}
+
+/* Calendar Input Styling */
+.p-calendar {
+    position: relative;
+    display: inline-flex;
+    max-width: 100%;
+}
+
+.p-calendar .p-inputtext {
+    padding-right: 2.5rem;
+    width: 100%;
+}
+
+.p-calendar .p-button.p-datepicker-trigger {
+    background-color: transparent;
+    border: none;
+    color: #6c757d;
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+}
+
+.p-calendar .p-button.p-datepicker-trigger:hover {
+    background-color: #f8f9fa;
+    color: #495057;
+}
+
+/* Fix for calendar panel positioning */
+.p-calendar .p-datepicker {
+    position: absolute;
+    top: 100%;
+    left: 0;
+}
+
+/* Override PrimeReact's default styles for calendar panel */
+.p-datepicker:not(.p-datepicker-inline) {
+    box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* Ensure calendar panel is not cut off at screen edges */
+.p-datepicker-panel.p-component {
+    transform-origin: center top;
+    position: fixed !important;
+    z-index: 9999 !important;
+}
+
+/* Fix for calendar panel when appended to body */
+body > .p-datepicker-panel {
+    position: absolute !important;
+    z-index: 9999 !important;
+    width: 240px !important;
+    max-width: 240px !important;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+/* Fix for right-aligned calendars */
+.p-calendar:last-child .p-datepicker,
+.p-calendar:nth-last-child(2) .p-datepicker {
+    right: 0;
+    left: auto;
+}

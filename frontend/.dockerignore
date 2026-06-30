@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.git
+.gitignore
+.env
+.env.*
+*.log
+e2e/.artifacts
+playwright-report
+test-results
+Dockerfile
+.dockerignore
+docs
+README.md
